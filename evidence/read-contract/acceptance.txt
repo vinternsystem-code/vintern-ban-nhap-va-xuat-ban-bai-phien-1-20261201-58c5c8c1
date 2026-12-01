@@ -1,0 +1,41 @@
+$ node --test test/acceptance.test.cjs
+Started: 2026-12-01T23:59:57.275403+07:00
+
+STDOUT
+TAP version 13
+# Subtest: draft không public; publish rồi sửa trở về draft
+not ok 1 - draft không public; publish rồi sửa trở về draft
+  ---
+  duration_ms: 0.6974
+  type: 'test'
+  location: '<workspace>\\test\\acceptance.test.cjs:6:1'
+  failureType: 'testCodeFailure'
+  error: 'TODO: saveDraft'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    Object.saveDraft (<workspace>\src\model.cjs:3:30)
+    TestContext.<anonymous> (<workspace>\test\acceptance.test.cjs:7:23)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: từ chối slug trùng/sai và publish nội dung rỗng
+ok 2 - từ chối slug trùng/sai và publish nội dung rỗng
+  ---
+  duration_ms: 0.8296
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 1
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 150.4438
+
+STDERR
+
+Exit code: 1
