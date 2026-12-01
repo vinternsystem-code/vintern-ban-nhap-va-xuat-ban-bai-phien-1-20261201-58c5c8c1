@@ -13,7 +13,7 @@ Ghi chú được chuẩn bị với sự hỗ trợ của AI. Đầu ra bên d�
 - Repo lúc lấy về chỉ có README khởi tạo, tại commit `77fdc00d9619452ba9d9a675ec6b79ae87cbca4b`.
 - Gói được cấp cho chính dự án trong V-INTERN là `MINI-BLOG-V1`, template version **2**. Gói công khai này có đủ README, package.json, demo, source TODO, public tests và sample data; đã lấy nguyên bản các tệp này vào nhánh để thực hiện bài. Không tự viết một starter thay thế khi thấy repo trống.
 - Danh sách tệp và SHA-256 lúc nhận gói: [starter-manifest.json](../evidence/read-contract/starter-manifest.json). Không truy cập bộ chấm riêng hoặc hidden tests.
-- Node.js đã kiểm tra: **v22.23.2**, đáp ứng yêu cầu Node 22+. Xem [node-version.log](../evidence/read-contract/node-version.log).
+- Node.js đã kiểm tra: **v22.23.2**, đáp ứng yêu cầu Node 22+. Xem [node-version.txt](../evidence/read-contract/node-version.txt).
 - Không chạy `npm install`; package không cần dependency, database, dịch vụ mạng hay secret để chạy các lệnh của bài.
 - Chạy lệnh từ thư mục gốc chứa `package.json`. Dữ liệu `data/sample.json` là dữ liệu giả đi kèm đề.
 
@@ -27,9 +27,9 @@ Ghi chú được chuẩn bị với sự hỗ trợ của AI. Đầu ra bên d�
 
 Đầu ra đầy đủ:
 
-- [demo.log](../evidence/read-contract/demo.log)
-- [demo-run.log](../evidence/read-contract/demo-run.log)
-- [acceptance.log](../evidence/read-contract/acceptance.log)
+- [demo.txt](../evidence/read-contract/demo.txt)
+- [demo-run.txt](../evidence/read-contract/demo-run.txt)
+- [acceptance.txt](../evidence/read-contract/acceptance.txt)
 - [commands.json](../evidence/read-contract/commands.json): thời điểm chạy, exit code, stdout và stderr.
 
 Đường dẫn tuyệt đối của máy trong stack trace được thay bằng `<workspace>` và xuống dòng của file log được chuẩn hóa LF trước khi đưa lên Git. Nội dung lệnh, thông báo lỗi, số test và exit code được giữ nguyên; log thô lưu riêng tại máy thực hiện.
