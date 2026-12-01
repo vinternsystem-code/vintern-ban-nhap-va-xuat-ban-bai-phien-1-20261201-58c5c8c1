@@ -1,0 +1,19 @@
+$ node demo.cjs --run
+Started: 2026-12-01T23:59:57.207203+07:00
+
+STDOUT
+Bản nháp và xuất bản bài viết — dữ liệu mẫu; chưa phải kết quả nghiệm thu
+[
+  {
+    "id": "p1",
+    "slug": "hoc-git",
+    "title": "Học Git",
+    "body": "Ví dụ plain text.",
+    "status": "draft"
+  }
+]
+
+STDERR
+TODO: listPublished
+
+Exit code: 2

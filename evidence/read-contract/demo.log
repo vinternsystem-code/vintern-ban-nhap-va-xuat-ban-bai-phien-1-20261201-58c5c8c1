@@ -1,0 +1,19 @@
+$ node demo.cjs
+Started: 2026-12-01T23:59:57.045068+07:00
+
+STDOUT
+Bản nháp và xuất bản bài viết — dữ liệu mẫu; chưa phải kết quả nghiệm thu
+[
+  {
+    "id": "p1",
+    "slug": "hoc-git",
+    "title": "Học Git",
+    "body": "Ví dụ plain text.",
+    "status": "draft"
+  }
+]
+API cần làm: saveDraft, publishPost, listPublished. Xem README; chạy --run sau khi hoàn thành.
+
+STDERR
+
+Exit code: 0

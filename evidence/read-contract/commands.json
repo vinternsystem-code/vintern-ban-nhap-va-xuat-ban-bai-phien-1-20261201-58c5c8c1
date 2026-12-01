@@ -1,0 +1,46 @@
+{
+  "scope": "Initial starter execution; no model functions implemented",
+  "pathRedaction": "Absolute workspace paths, including escaped paths, replaced with <workspace>; log-file line endings normalized to LF; original raw results kept locally outside the repository",
+  "commands": [
+    {
+      "command": "node --version",
+      "startedAt": "2026-12-01T23:59:56.965451+07:00",
+      "elapsedMs": 77,
+      "exitCode": 0,
+      "stdout": "v22.23.2\r\n",
+      "stderr": "",
+      "expectedInitialExitCode": 0,
+      "expectedInitialStateObserved": true
+    },
+    {
+      "command": "node demo.cjs",
+      "startedAt": "2026-12-01T23:59:57.045068+07:00",
+      "elapsedMs": 161,
+      "exitCode": 0,
+      "stdout": "Bản nháp và xuất bản bài viết — dữ liệu mẫu; chưa phải kết quả nghiệm thu\n[\n  {\n    \"id\": \"p1\",\n    \"slug\": \"hoc-git\",\n    \"title\": \"Học Git\",\n    \"body\": \"Ví dụ plain text.\",\n    \"status\": \"draft\"\n  }\n]\nAPI cần làm: saveDraft, publishPost, listPublished. Xem README; chạy --run sau khi hoàn thành.\n",
+      "stderr": "",
+      "expectedInitialExitCode": 0,
+      "expectedInitialStateObserved": true
+    },
+    {
+      "command": "node demo.cjs --run",
+      "startedAt": "2026-12-01T23:59:57.207203+07:00",
+      "elapsedMs": 66,
+      "exitCode": 2,
+      "stdout": "Bản nháp và xuất bản bài viết — dữ liệu mẫu; chưa phải kết quả nghiệm thu\n[\n  {\n    \"id\": \"p1\",\n    \"slug\": \"hoc-git\",\n    \"title\": \"Học Git\",\n    \"body\": \"Ví dụ plain text.\",\n    \"status\": \"draft\"\n  }\n]\n",
+      "stderr": "TODO: listPublished\n",
+      "expectedInitialExitCode": 2,
+      "expectedInitialStateObserved": true
+    },
+    {
+      "command": "node --test test/acceptance.test.cjs",
+      "startedAt": "2026-12-01T23:59:57.275403+07:00",
+      "elapsedMs": 246,
+      "exitCode": 1,
+      "stdout": "TAP version 13\n# Subtest: draft không public; publish rồi sửa trở về draft\nnot ok 1 - draft không public; publish rồi sửa trở về draft\n  ---\n  duration_ms: 0.6974\n  type: 'test'\n  location: '<workspace>\\\\test\\\\acceptance.test.cjs:6:1'\n  failureType: 'testCodeFailure'\n  error: 'TODO: saveDraft'\n  code: 'ERR_TEST_FAILURE'\n  stack: |-\n    Object.saveDraft (<workspace>\\src\\model.cjs:3:30)\n    TestContext.<anonymous> (<workspace>\\test\\acceptance.test.cjs:7:23)\n    Test.runInAsyncScope (node:async_hooks:214:14)\n    Test.run (node:internal/test_runner/test:1047:25)\n    Test.start (node:internal/test_runner/test:944:17)\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\n  ...\n# Subtest: từ chối slug trùng/sai và publish nội dung rỗng\nok 2 - từ chối slug trùng/sai và publish nội dung rỗng\n  ---\n  duration_ms: 0.8296\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 1\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 150.4438\n",
+      "stderr": "",
+      "expectedInitialExitCode": 1,
+      "expectedInitialStateObserved": true
+    }
+  ]
+}

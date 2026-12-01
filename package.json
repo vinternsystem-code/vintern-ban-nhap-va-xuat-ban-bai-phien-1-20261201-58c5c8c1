@@ -1,0 +1,13 @@
+{
+  "name": "vintern-mini-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Module Blog plain text: lưu bản nháp, xuất bản theo slug và chỉ trả bài công khai; không dựng hệ thống CMS lớn.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node demo.cjs",
+    "test": "node --test test/acceptance.test.cjs"
+  }
+}

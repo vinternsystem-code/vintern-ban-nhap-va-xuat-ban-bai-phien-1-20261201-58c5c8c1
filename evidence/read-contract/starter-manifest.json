@@ -1,0 +1,34 @@
+{
+  "source": "Assigned public learningPackage from V-INTERN project",
+  "templateCode": "MINI-BLOG-V1",
+  "templateVersion": 2,
+  "baseCommit": "77fdc00d9619452ba9d9a675ec6b79ae87cbca4b",
+  "sourceWasReadOnly": true,
+  "privateAssessmentsAccessed": false,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "fa5aa0d30339d2c81ece7a99c58acac2a069aa17b2551d8dc8709d2c35e82bc7"
+    },
+    {
+      "path": "package.json",
+      "sha256": "b1b706e095baf224205a782a12cb762cd97c7a3ed950774ad29303bc202b7a69"
+    },
+    {
+      "path": "src/model.cjs",
+      "sha256": "7153c65ea072a84d1332df04011ea80edfd62f6dc277e91d7d872dfcee4d4b18"
+    },
+    {
+      "path": "demo.cjs",
+      "sha256": "dd6ec5688c1b83fbbd6eeb5e0719a981038e3650e05e43cf8ea663029a925f39"
+    },
+    {
+      "path": "test/acceptance.test.cjs",
+      "sha256": "4c5bfe221fca15eff888986a024308087154f9171b5fea48908cf210acaac993"
+    },
+    {
+      "path": "data/sample.json",
+      "sha256": "489418052acc14bb8f80dd33c1b8544b59a7464ac80b37b41f7e1d6f412c4816"
+    }
+  ]
+}
